@@ -16,8 +16,13 @@ Windows 10 Pro
 Overclocked to level 2
 Windows Game Mode: Off
 =VR Virtual Reality=
-Oculus 2 v28
-Oculus App v28
+Oculus Quest 2
+:v28
+
+Oculus App 
+:v28
+
+Oculus Tray Tool 
 ==OpenXr==
 Set to use Oculus VR by setting
 :regedit: \HKEY_LOCAL_MACHINE\SOFTWARE\Khronos\OpenXR\1:
