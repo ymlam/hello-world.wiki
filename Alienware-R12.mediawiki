@@ -2,7 +2,6 @@
 Dell
 <p>Purchased: 04/11/2021
 <p>Delivered: 05/06/2021
-<p>Service Tag: 9P18KD3
 =Hardware=
 * 11th Gen Intel(R) Core(TM) i9-11900KF @ 3.50GHz
 * 64GB
