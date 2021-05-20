@@ -1,18 +1,15 @@
-# Alienware R12
+=Alienware R12=
 Dell
-
-Purchased: 04/11/2021
-
-Delivered: 05/06/2021
-
-Service Tag: 9P18KD3
-# Hardware
+<p>Purchased: 04/11/2021
+<p>Delivered: 05/06/2021
+<p>Service Tag: 9P18KD3
+=Hardware=
 * 11th Gen Intel(R) Core(TM) i9-11900KF @ 3.50GHz
 * 64GB
 * NVIDIA GPU RTX 3090
 * 2TB SSD
 * 2TB HSD
 * 1000 W power supply
-# Windows 10 Pro
-# System Configuration
+=Windows 10 Pro=
+=System Configuration=
 Overclocked to level 2
