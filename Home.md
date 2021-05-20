@@ -1,5 +1,5 @@
-Welcome to the hello-world wiki!
+# Welcome to the hello-world wiki!
 
 Alienware R12 setup
-=Flight Simulator=
+# Flight Simulator
 Oculus 2
