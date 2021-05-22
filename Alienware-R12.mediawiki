@@ -43,7 +43,7 @@ Version 0.87.4.0
 Installed.
 =Change Log=
 ==5/22==
-Follow: https://docs.microsoft.com/en-us/windows/wsl/install-win10 manual installation
+Follow: https://docs.microsoft.com/en-us/windows/wsl/install-win10 manual installation of wsl
   dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
   dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
 
