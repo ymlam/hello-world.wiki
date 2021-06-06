@@ -15,20 +15,22 @@ Windows 10 Pro
 Overclocked to level 2
 =NVIDIA GPU=
 power management mode: prefer maximum performance
-
+<p>
 texture filtering quality: high performance
 
 =Windows 10=
 Ref: https://www.youtube.com/watch?v=rhqsfT8qtGE
-
+<p>
 Windows Game Mode: Off
-
+<p>
 File Explorer => Program Files => windows Apps => microsoftflightsimulato/FlightSimulator.exe 
-  right click this exe file.  =>properties => compatibility =? set settings for all users => disable full screen optimization, change high dpi settings => override high DPI scaling behavior => turn it on
-
+  right click this exe file  =>properties => compatibility => settings for all users => 
+1. disable full screen optimization, 
+2. change high dpi settings => override high DPI scaling behavior => turn it on
+<p>
 during write apply changes process, ignore error screen.
-
-performance options screen -> advanced => adjust appearance of windows: select background services
+<p>
+windows "performance options" screen => advanced => adjust appearance of windows: select background services
 
 
 
