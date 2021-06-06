@@ -13,7 +13,25 @@ Dell
 Windows 10 Pro
 =System Configuration=
 Overclocked to level 2
+=NVIDIA GPU=
+power management mode: prefer maximum performance
+
+texture filtering quality: high performance
+
+=Windows 10=
+Ref: https://www.youtube.com/watch?v=rhqsfT8qtGE
+
 Windows Game Mode: Off
+
+File Explorer => Program Files => windows Apps => microsoftflightsimulato/FlightSimulator.exe 
+  right click this exe file.  =>properties => compatibility =? set settings for all users => disable full screen optimization, change high dpi settings => override high DPI scaling behavior => turn it on
+
+during write apply changes process, ignore error screen.
+
+performance options screen -> advanced => adjust appearance of windows: select background services
+
+
+
 =VR Virtual Reality=
 Oculus Quest 2
 :v28
