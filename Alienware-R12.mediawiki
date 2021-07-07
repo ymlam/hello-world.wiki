@@ -61,6 +61,27 @@ Version 0.87.4.0
 <p>Recommended SS: 1.3
 =WSL 2 / Ubuntu 20.4=
 Installed.
+=Virtual Box / Ubuntu 20.4=
+2 installations: WAGNER and RAVEL
+
+WAGNER is rebuild starting from the point of birth snapshot of RAVEL.
+
+==WATNER==
+Cloned from a snapshot starting from RAVEL taken from its birth, and before any application was installed.
+
+Apt get git
+
+git clone https::/git.link2tek.net/yleung/bin
+
+bin/lconfig
+  select 18 to install chrome
+
+During Chrome installation, I was asked for a password for a keyring wanted by some unknamed application.  I gave talk2me
+Signed in as ymlam6@gmail.com, I was able to share use of all chrome's settings, including previously remembered passwords.
+This was a problem with RAVEL.  
+
+
+
 =Change Log=
 ==5/22==
 Follow: https://docs.microsoft.com/en-us/windows/wsl/install-win10 manual installation of wsl
