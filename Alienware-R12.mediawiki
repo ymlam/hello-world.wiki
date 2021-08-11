@@ -64,22 +64,31 @@ Installed.
 =Virtual Box / Ubuntu 20.4=
 2 installations: WAGNER and RAVEL
 
-WAGNER is rebuild starting from the point of birth snapshot of RAVEL.
+WAGNER is built starting from the point of at-birth snapshot of RAVEL.  WAGNER was then removed.
 
-==WATNER==
-Cloned from a snapshot starting from RAVEL taken from its birth, and before any application was installed.
+==Eclipse==
+===php xdebug===
+xdebug 3.0.2 was installed in file /usr/lib/php/20190902/xdebug.so
 
-Apt get git
+configured in /etc/php/7.4/mods-available/xdebug.ini
+<pre>
+zend_extension=xdebug.so
+;zend_extension=/usr/lib/php/20190902/xdebug.so
+xdebug.mode=debug
+;;xdebug.start_with_request=yes
+;xdebug.remote_handler=dbgp
+;xdebug.client_host=localhost
+;xdebug.client_port=9000
+;xdebug.show_local_vars=0
+</pre>
 
-git clone https::/git.link2tek.net/yleung/bin
-
-bin/lconfig
-  select 18 to install chrome
-
-During Chrome installation, I was asked for a password for a keyring wanted by some unknamed application.  I gave talk2me
-Signed in as ymlam6@gmail.com, I was able to share use of all chrome's settings, including previously remembered passwords.
-This was a problem with RAVEL.  
-
+Both apache2 php and cli php refers to this configuration using soft links to the above file:
+<pre>
+  /etc/php/7.4/apache2/conf.d/20-xdebug.ini -> /etc/php/7.4/mods-available/xdebug.ini
+  /etc/php/7.4/cli/conf.d/20-xdebug.ini -> /etc/php/7.4/mods-available/xdebug.ini
+</pre>
+This makes the debug port to be 9000 in both apache and cli debugging.  This port is used in both types of eclipse debug configurations.
+  
 
 
 =Change Log=
