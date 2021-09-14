@@ -89,9 +89,19 @@ Both apache2 php and cli php refers to this configuration using soft links to th
 </pre>
 This makes the debug port to be 9000 in both apache and cli debugging.  This port is used in both types of eclipse debug configurations.
   
-
-
+==Mount Stora Files==
+Add line to /etc/fstab 
+  //stora/FamilyLibrary /mnt/stora cifs username=peter,password=shangha1,rw,nounix,iocharset=utf8,file_mode=0644,dir_mode=0755,vers=1.0	0	0
+Install cifs package and mount stora to /mnt/stora
+  sudo apt install cifs-utils
+  sudo mkdir /mnt/stora
+  mount -a
 =Change Log=
+==09/13/2021==
+Mount stora files.
+
+
+
 ==5/22==
 Follow: https://docs.microsoft.com/en-us/windows/wsl/install-win10 manual installation of wsl
   dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
@@ -105,4 +115,3 @@ Set wsl version:
    wsl --set-default-version 2
 
 Installed Ubuntu 20.04 LTS from Wndows Microsoft Store.  Login credentials ymlam:talk2me
-
