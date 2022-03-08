@@ -10,9 +10,12 @@ Dell
 * 2TB HSD
 * 1000 W power supply
 =OS=
-Windows 10 Pro
+Windows 11 Pro.
+
+Updated from Windows 10 Pro in 3/6/2022.
 =System Configuration=
-Overclocked to level 2
+Not overclocked.  Originally
+overclocked to level 2, but the system suffered at least 2 setbacks which caused it automatically reversed the overclocking.
 =NVIDIA GPU=
 power management mode: prefer maximum performance
 <p>
@@ -60,13 +63,15 @@ Version 0.87.4.0
 <p>Bitrate: 300
 <p>Recommended SS: 1.3
 =WSL 2 / Ubuntu 20.4=
-Installed.
+WSL installed and later removed as it was determined to cause virtual Ubuntus in VirtualBox not to work properly.
 =Virtual Box / Ubuntu 20.4=
-2 installations: WAGNER and RAVEL
-
-WAGNER is built starting from the point of at-birth snapshot of RAVEL.  WAGNER was then removed.
-
+Oracle VirtualBox 6.4.32 installed.
+Multiple virtual Ubuntu's created.  Main one for use is PUCCINI.
+Other virtual Ubuntu's were cloned as PUCCINI at various steps while buildiing PUCCINI.
 ==Eclipse==
+Eclipse was built in this steps:
+# Use Eclilpse Installer to install the Eclipse for PHP.
+# Add java components for java development.
 ===php xdebug===
 xdebug 3.0.2 was installed in file /usr/lib/php/20190902/xdebug.so
 
@@ -115,3 +120,17 @@ Set wsl version:
    wsl --set-default-version 2
 
 Installed Ubuntu 20.04 LTS from Wndows Microsoft Store.  Login credentials ymlam:talk2me
+==01/01/2022==
+The virtual Ubuntu named PUCCINI often exhibited a spontaneous 'Progrm Error' popup.  But seemed harmless.  The system often suffered from corrupted file system.  May be related to the spontaneous 'Program Error' popup.
+==03/06/2022==
+Upgraded to Windows 11 Pro.
+
+Reloaded VirtualBox 6.4.32
+
+Created virtual Ubuntu_new from iso disk. Configured and installed components up to and including the execution of lconfig towards producing the AlertTek development environment.  Problem: 'snake 01' does not work.
+
+Various clones were made during the process for future reproducibiliy.  Could not run these clones simultaneously.  Startup and shutdown of these virtual machines were not always successful.
+==03/07/2022==
+Fixed above problems with Yiu Leung.
+# Should use l2t01 instead of l2t02 for copying user configuration
+# Determined that the WSL in windows was interfering with proper exedcution of virtual machines.  Uninstalled WSL in Windows.  Then virtual machines work fine, and multiple virtual machines can be run simulteneously. No more the spontaneous 'Program Error' popup.
