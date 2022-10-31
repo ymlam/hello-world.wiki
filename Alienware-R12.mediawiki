@@ -44,6 +44,11 @@ Oculus Quest 2
 Oculus App 
 :v28
 
+https://www.reddit.com/r/oculus/comments/l226w8/openxr_and_oculus_minecraft_msfs2020_etc/
+
+in the oculus program on your pc go to settings, beta, public test channel
+
+let it restart
 Oculus Tray Tool 
 ==OpenXr==
 Set to use Oculus VR by setting
